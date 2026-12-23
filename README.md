@@ -25,10 +25,6 @@
 
 ## 📌 Featured projects
 
-### 🌊 [FloodML](https://github.com/Samarth281/FloodML)
-Predicts flood risk from live weather data.
-`Python` `Scikit-learn` `Flask` `MongoDB`
-
 ### 💊 [AR-MediScan](https://github.com/Samarth281/ar-mediscan)
 Browser-based medicine scanner using the device camera.
 `JavaScript` `MediaDevices API` `REST API`
